@@ -63,13 +63,15 @@ The diagram below shows how the GPIO pins are connected to the 16 interrupt line
 
  1. click on STM 32 CUBE IDE, the following screen will appear
     
- ![image](https://user-images.githubusercontent.com/36288975/226189166-ac10578c-c059-40e7-8b80-9f84f64bf088.png)
+ <img width="1293" height="695" alt="image" src="https://github.com/user-attachments/assets/e5709feb-1497-4e74-a1d2-a0f0d14cd9ee" />
+
 
  2. click on FILE, click on new stm 32 project
   
- ![image](https://user-images.githubusercontent.com/36288975/226189215-2d13ebfb-507f-44fc-b772-02232e97c0e3.png)
+ <img width="1297" height="697" alt="image" src="https://github.com/user-attachments/assets/a2663839-a21b-40bf-b99a-a7c36332106e" />
+
  
-![image](https://user-images.githubusercontent.com/36288975/226189230-bf2d90dd-9695-4aaf-b2a6-6d66454e81fc.png)
+<img width="1297" height="695" alt="image" src="https://github.com/user-attachments/assets/fa52d435-82f9-40ea-816d-3deadfc84ea2" />
 
 3. select the target to be programmed  as shown below and click on next 
 
@@ -97,11 +99,11 @@ The diagram below shows how the GPIO pins are connected to the 16 interrupt line
 
 8. edit the program and as per required
    
-![image](https://user-images.githubusercontent.com/36288975/226189461-a573e62f-a109-4631-a250-a20925758fe0.png)
+<img width="1297" height="693" alt="image" src="https://github.com/user-attachments/assets/fdf76ab6-5d01-4b0c-8e80-0f71eec96e3d" />
 
 9. use project and build all
     
-![image](https://user-images.githubusercontent.com/36288975/226189554-3f7101ac-3f41-48fc-abc7-480bd6218dec.png)
+<img width="1295" height="697" alt="image" src="https://github.com/user-attachments/assets/2153ae90-94c4-4912-af7a-67da1acb5c05" />
 
 10. once the project is build
     
@@ -116,7 +118,7 @@ The diagram below shows how the GPIO pins are connected to the 16 interrupt line
 
 13. Connect the STM board through the COM port, then upload the corresponding project ELF file/Hex file or Bin file in Erasing & Programming Window,while ensuring the board is in flash mode, and click on 'Start Program'.
 
-    ![image](https://github.com/user-attachments/assets/9383531d-8204-4697-9321-55afb6abee2e)
+<img width="1296" height="693" alt="image" src="https://github.com/user-attachments/assets/6523ddfc-9acd-406b-9801-848e4d12ea8d" />
 
 14.  After the file download is complete, switch your board to run mode and press the reset button to see the output
 
